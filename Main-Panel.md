@@ -33,6 +33,107 @@ It writes / reads almost all values from the `Skin` Category to / from a .json f
 
 # Rig
 ## Eye Settings
-<img width="311" height="200" alt="image" src="https://github.com/user-attachments/assets/72c4524d-627c-47cf-922e-356b9c12d534"
+ ### Dynamic Eyes 
+
+<img width="292" height="97" alt="image" src="https://github.com/user-attachments/assets/2237fb4a-0db9-41bb-96a4-1f6ac067cbcf" />
+
+Allows for easy cartoony expressions.
+
+Default Value is 0.5
+
+<img width="465" height="251" alt="image" src="https://github.com/user-attachments/assets/110f0086-7024-41c8-abf9-d8f21ff4d3bc" />
+
+_Dynamic Eye = 0 (Left) vs Dynamic Eye = 1 (Right)_
+
+### Track Eyes
+
+<img width="222" height="152" alt="image" src="https://github.com/user-attachments/assets/44057c4f-ace9-4d9f-81e9-1021b961b49c" />
+
+Enables Classic Eye Target Constraint
+
+<img width="375" height="214" alt="image" src="https://github.com/user-attachments/assets/75636465-98d0-4ea5-b1e6-73b887170e85" />
+
+The Track Parent Controls can set the Parent of the Tracker to either Root or Head
+
+## Arm Settings
+### Slim Arm
+<img width="223" height="35" alt="image" src="https://github.com/user-attachments/assets/70d78b8b-de4c-497a-92d0-891483285777" />
+
+has been moved to Skin
+
+### IK Arms
+Toggles IK vs FK for either Arm
+
+`0 = FK `
+`1 = IK`
+
+_You can also Snap between IK and FK. Buttons for that are in the Functions Tab_
+
+### Stretchy Arms
+When IK is enabled, this will stretch the Arm to always reach its IK Handle
+
+## Body Settings
+### Torso Inherit Rotation
+Toggles if the Torso inherit its rotation from the Hips
+
+### Head Inherit Rotation
+Toggles if the Head inherits its rotation from the Torso
+
+### Hip Bone
+will add an additional bone to mimic BPS V4 behaviour
+
+## Leg Settings
+### IK Legs
+Toggles IK vs FK for either Leg
+`0 = FK `
+`1 = IK`
+# Functions
+
+### Stretchy Legs
+When IK is enabled, this will stretch the Leg to always reach its IK Handle
+
+### Fancy Feet
+Attempts to keep the foot level with its handle
+
+<img width="324" height="341" alt="image" src="https://github.com/user-attachments/assets/7ba725d4-1194-410f-b68b-1fb2cb7df8da" />
+
+<img width="359" height="337" alt="image" src="https://github.com/user-attachments/assets/51e2df12-2ce5-48ea-a9df-666f561b508a" />
+
+
+Fancy Feet On (Left) vs Fancy Feet Off (Right)
+
+## Roundness Settings
+<img width="28" height="20" alt="image" src="https://github.com/user-attachments/assets/f54c6cd2-a8d5-4f51-9ccf-27da2214a6a3" />
+toggles Roundness in the Viewport
+
+<img width="24" height="16" alt="image" src="https://github.com/user-attachments/assets/1cba24e4-0807-4fe3-b6b2-d2560daedb61" />
+toggles roundness in Render
 
 # Functions
+## Helpers
+keyframes all animatable Custom Properties (such as IK/FK etc) to create the needed curves in the timeline
+
+## Snapping
+uses the `Smart Snapping` from the Settings
+if Smart Snapping is enabled:
+Snaps in the seleted direction and automatically places keyframes 
+if Smart Snapping is disabled:
+Snaps in the selected direction and does not place keyframes
+
+## Retargetting
+`Regargeting` toggles if the rig is controlled by the Mixamo compatible armature or not
+
+`Show Mixamo Rig` Unhides the mixamo rig for you to apply animations to
+
+## Optimization
+!Important! None of these Settings have an effect on the final Render
+
+`Layer 02 Viewport` disables Layer 02 in the viewport Only
+
+`SubD Viewport` and `Render` set the level of subdivision applied for the roundness respectively
+
+`Proxies` toggles if proxies are displayed
+
+`Render Mesh` toggles if the render Mesh is displayed
+
+`Enable Geo Nodes` toggles some more expensive geo nodes in the viewport. 
