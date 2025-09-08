@@ -26,7 +26,7 @@ refreshes the rig list
 
 names all relevant collections and meshes to your specified name
 
-Materials are not yes being renamed
+Materials are not yet supported
 
 <img width="102" height="25" alt="image" src="https://github.com/user-attachments/assets/f868455e-4282-488d-af24-a3bff064ff9b" />
 
